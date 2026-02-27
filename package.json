@@ -1,0 +1,15 @@
+{
+  "name": "api-testing-playwright",
+  "version": "1.0.0",
+  "description": "REST API Testing using Playwright APIRequestContext + JavaScript",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:posts": "npx playwright test tests/posts.spec.js",
+    "test:users": "npx playwright test tests/users.spec.js",
+    "test:todos": "npx playwright test tests/todos.spec.js",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0"
+  }
+}
